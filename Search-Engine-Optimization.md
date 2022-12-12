@@ -5,3 +5,6 @@
 ## Simple definition of SEO
 
 &nbsp;&nbsp;&nbsp;&nbsp;In simple terms ,SEO is the process of enhancing the site to increase its visibility each time the people search for products or services in Google,Bing and other search engines.
+
+### Formal definition of SEO
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is a means to improve the quality and quantity of website traffic to a site or webpage using search engines.As a consequence ,the pages are not just easily findable but are more relevant and popular with respect to user search queries
