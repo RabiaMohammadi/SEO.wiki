@@ -64,5 +64,8 @@ Inorder to optimize the site,the user has to focus on keywords. Insense ,it will
 
 • Higher return on investment:-The user invest the money into your website and into marketing campaigns which leads to the website pages.In this process the top performing site increases the returns of campaigns .
 
+&nbsp;&nbsp;&nbsp;Thus,SEO increases brand awareness through online visibility,leads sales or loyal customers.
+
+
 
 
