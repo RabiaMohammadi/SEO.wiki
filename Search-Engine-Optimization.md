@@ -22,11 +22,47 @@
 
 &nbsp;&nbsp;&nbsp;It is important to highlight certain points :-
 * 	How the Google analyse which page is to display  first in the search engine result page each time the user rises a query.
-** 	Next comes how Google translates the web content into traffic to the website 
+* 	Next comes how Google translates the web content into traffic to the website 
  
-&nbsp;&nbsp;&nbsp;This entire working becomes simple through the use of SEO.The  search engines such as google and Bing make use of bots to crawl through the pages on the web.It navigates through multiple sites to gather,categorising ,storing information related to the search .These gathered  information is then arranged into the index.So, therefore each time a user searches something and google is  generating  the results instantly ,it means that it is pulling the results from its index not from web itself
+&nbsp;&nbsp;&nbsp;This entire working becomes simple through the use of SEO.The  search engines such as google and Bing make use of bots to crawl through the pages on the web.It navigates through multiple sites to gather,categorising ,storing information related to the search .These gathered  information is then arranged into the index.So, therefore each time a user searches something and google is  generating  the results instantly ,it means that it is pulling the results from its index not from web itself.
 
+&nbsp;&nbsp;&nbsp;The Google makes use of sophisticated algorithms so as to generate results depending upon various criteria such as ranking,quality of content ,its relevance of search query ,the website (domain) it belongs to.As a consequence ,the Google analyses  the order in which the pages should appear in the results for the query .But if the search is not relevant,the user can interact and indicate that the search is irrelevant or not satisfying .The step also gets factored into the algorithm.
 
+&nbsp;&nbsp;&nbsp;In the whole process making the SEO operates as a complex feedback system .It pulls and surfaces the most accurate,trustworthy, 
+relevant results for any given search.Thus generating most relevant content which satisfies Google’s expertise,authorithy and trust requirements(EAT).
+
+##### Various types of SEO
+Many search engines and Google take various aspects into consideration at the time of ranking the content.The core types of SEO are categorized into three namely:-
+
+* 	On –page SEO
+*	Off –page SEO
+*	Technical SEO
+
+•       On-page SEO
+
+&nbsp;&nbsp;&nbsp;It mainly deals with improving the quality and structure of content on the web-page .Some of the important factors which plays a main role in on-page SEO are content quality,keywords and HTML tags.
+
+* 	Off-page SEO
+
+&nbsp;&nbsp;&nbsp;It mainly deals with bringing other web sites and other pages to the site.This is done inorder to link the page which the user is trying to make the effective use of it.Some of the important factors which plays an important role in off-page SEO are –backlinks,internal linking and reputation.
+
+* 	Technical SEO
+
+&nbsp;&nbsp;&nbsp;It mainly deals with improvising the overall performance of the sites on search engines.Some of the important factors which plays an important roles are security pertaining to the site,UX and structure.
+
+###### Benefits and importance of SEO
+&nbsp;&nbsp;&nbsp;The SEO is the integral part of online marketing .This is because, the search is the most common method that the users adopt to navigate the web.It is the very powerful and lucrative effort.Its goal is to increase the site ranking in organic search result .Due to this, it adopts various practices like optimizing Adwords,shopping and local results.
+
+###### Benefits    
+
+•  High website traffic:- Each time the website is optimized for search engines,it attracts more traffic which in turn increases brand awareness .
+
+•  High customer visits:-
+Inorder to optimize the site,the user has to focus on keywords. Insense ,it will incur relevant traffic when user types the ideal keywords.
+
+•  High reputation:-A good  content is ranked higher on Google .This instantly creates credibility for the user business.Once the Google trusts the user,people starts trusting.
+
+• Higher return on investment:-The user invest the money into your website and into marketing campaigns which leads to the website pages.In this process the top performing site increases the returns of campaigns .
 
 
 
