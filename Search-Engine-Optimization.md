@@ -15,6 +15,14 @@
 
 2. [Simple definition of SEO](#simple-definition-of-seo)
 
+3. [Formal definition of SEO](#formal-definition-of-seo)
+
+4. [How does SEO works](#how-does-seo-works)
+
+5. [Various types of SEO](#various-types-of-seo)
+
+6. [Benefits and importance of SEO](#benefits-and-importance-of-seo)
+
 
 #### How does SEO operate
  
@@ -38,8 +46,9 @@ Many search engines and Google take various aspects into consideration at the ti
 *	Off –page SEO
 *	Technical SEO
 
-•       On-page SEO
 
+
+*       On-page SEO
 &nbsp;&nbsp;&nbsp;It mainly deals with improving the quality and structure of content on the web-page .Some of the important factors which plays a main role in on-page SEO are content quality,keywords and HTML tags.
 
 * 	Off-page SEO
