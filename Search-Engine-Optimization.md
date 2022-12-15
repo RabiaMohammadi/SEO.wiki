@@ -75,6 +75,15 @@ Inorder to optimize the site,the user has to focus on keywords. Insense ,it will
 
 &nbsp;&nbsp;&nbsp;Thus,SEO increases brand awareness through online visibility,leads sales or loyal customers.
 
+  Lets take a look at the video for better understanding:-
+
+<div align="left">
+       <a href="https;//www.youtube.com/watch?v=DvwS7cV9GmQ">
+<img src="https//img.youtube.com/vi/DvwS7cV9GmQ/o.jpg"style"="width:100;">
+<a>
+</div>
+ 
+
 
 
 
